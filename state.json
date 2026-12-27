@@ -1,29 +1,8 @@
 {
   "account": {
     "initialBalance": 10000,
-    "balance": 5043.575772956114,
+    "balance": 4834.567509170489,
     "holdings": {
-      "SOL": {
-        "side": "SHORT",
-        "amount": 11.717404428147734,
-        "avgPrice": 59.85,
-        "boughtAt": "10:43:03 PM",
-        "initialMargin": 701.286655024642
-      },
-      "BNB": {
-        "side": "SHORT",
-        "amount": 1.3268807921343475,
-        "avgPrice": 465.1,
-        "boughtAt": "10:43:04 PM",
-        "initialMargin": 617.132256421685
-      },
-      "ADA": {
-        "side": "SHORT",
-        "amount": 5150.06149407521,
-        "avgPrice": 0.1266,
-        "boughtAt": "10:43:04 PM",
-        "initialMargin": 651.9977851499216
-      },
       "SHIB": {
         "side": "SHORT",
         "amount": 211116331.1939158,
@@ -31,22 +10,147 @@
         "boughtAt": "10:43:05 PM",
         "initialMargin": 667.127606572774
       },
-      "BTC": {
-        "side": "SHORT",
-        "amount": 0.013873603938060305,
-        "avgPrice": 49168.94,
-        "boughtAt": "10:43:18 PM",
-        "initialMargin": 682.1503996142509
-      },
       "PEPE": {
         "side": "SHORT",
         "amount": 179104253.30099836,
         "avgPrice": 0.00000384,
         "boughtAt": "10:43:49 PM",
         "initialMargin": 687.7603326758336
+      },
+      "ETH": {
+        "side": "LONG",
+        "amount": 0.4345924955718149,
+        "avgPrice": 1580.55,
+        "boughtAt": "1:59:09 AM",
+        "initialMargin": 686.895168876032
+      },
+      "DOGE": {
+        "side": "LONG",
+        "amount": 15674.492892739965,
+        "avgPrice": 0.04864,
+        "boughtAt": "1:59:09 AM",
+        "initialMargin": 762.407334302872
+      },
+      "XRP": {
+        "side": "LONG",
+        "amount": 933.1815999059764,
+        "avgPrice": 0.8028,
+        "boughtAt": "1:59:10 AM",
+        "initialMargin": 749.1581884045179
+      },
+      "AVAX": {
+        "side": "LONG",
+        "amount": 114.75356062593137,
+        "avgPrice": 5.745,
+        "boughtAt": "1:59:10 AM",
+        "initialMargin": 659.2592057959757
       }
     },
     "tradeHistory": [
+      {
+        "id": 1798336750250,
+        "symbol": "AVAXUSDT",
+        "type": "LONG",
+        "action": "LONG",
+        "price": 5.745,
+        "amount": 114.7536,
+        "totalUSDT": 659.26,
+        "time": "1:59:10 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Green Trend [Wickless SuperTrend]"
+      },
+      {
+        "id": 1798336750096,
+        "symbol": "XRPUSDT",
+        "type": "LONG",
+        "action": "LONG",
+        "price": 0.8028,
+        "amount": 933.1816,
+        "totalUSDT": 749.16,
+        "time": "1:59:10 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Green Trend [Wickless SuperTrend]"
+      },
+      {
+        "id": 1798336749941,
+        "symbol": "ADAUSDT",
+        "type": "CLOSE SHORT",
+        "action": "CLOSE SHORT",
+        "price": 0.1266,
+        "amount": 5150.0615,
+        "totalUSDT": 652,
+        "time": "1:59:09 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Trend Reversal (Turned Green)"
+      },
+      {
+        "id": 1798336749786,
+        "symbol": "DOGEUSDT",
+        "type": "LONG",
+        "action": "LONG",
+        "price": 0.04864,
+        "amount": 15674.4929,
+        "totalUSDT": 762.41,
+        "time": "1:59:09 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Green Trend [Wickless SuperTrend]"
+      },
+      {
+        "id": 1798336749633,
+        "symbol": "BNBUSDT",
+        "type": "CLOSE SHORT",
+        "action": "CLOSE SHORT",
+        "price": 466.8,
+        "amount": 1.3269,
+        "totalUSDT": 619.39,
+        "time": "1:59:09 AM",
+        "pnl": -2.26,
+        "pnlPercent": -0.37,
+        "reason": "Trend Reversal (Turned Green)"
+      },
+      {
+        "id": 1798336749479,
+        "symbol": "SOLUSDT",
+        "type": "CLOSE SHORT",
+        "action": "CLOSE SHORT",
+        "price": 59.85,
+        "amount": 11.7174,
+        "totalUSDT": 701.29,
+        "time": "1:59:09 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Trend Reversal (Turned Green)"
+      },
+      {
+        "id": 1798336749325,
+        "symbol": "ETHUSDT",
+        "type": "LONG",
+        "action": "LONG",
+        "price": 1580.55,
+        "amount": 0.4346,
+        "totalUSDT": 686.9,
+        "time": "1:59:09 AM",
+        "pnl": 0,
+        "pnlPercent": 0,
+        "reason": "Green Trend [Wickless SuperTrend]"
+      },
+      {
+        "id": 1798336749171,
+        "symbol": "BTCUSDT",
+        "type": "CLOSE SHORT",
+        "action": "CLOSE SHORT",
+        "price": 49284.25,
+        "amount": 0.0139,
+        "totalUSDT": 683.75,
+        "time": "1:59:09 AM",
+        "pnl": -1.6,
+        "pnlPercent": -0.23,
+        "reason": "Trend Reversal (Turned Green)"
+      },
       {
         "id": 1798325029003,
         "symbol": "PEPEUSDT",
@@ -722,113 +826,9 @@
         "pnl": 0,
         "pnlPercent": 0,
         "reason": "Green Trend [Wickless SuperTrend]"
-      },
-      {
-        "id": 1798232052582,
-        "symbol": "SUIUSDT",
-        "type": "CLOSE SHORT",
-        "action": "CLOSE SHORT",
-        "price": 0.5798,
-        "amount": 1003.4172,
-        "totalUSDT": 581.78,
-        "time": "8:54:12 PM",
-        "pnl": 1.51,
-        "pnlPercent": 0.26,
-        "reason": "Trend Reversal (Turned Green)"
-      },
-      {
-        "id": 1798232052451,
-        "symbol": "NEARUSDT",
-        "type": "CLOSE SHORT",
-        "action": "CLOSE SHORT",
-        "price": 2.22,
-        "amount": 299.3792,
-        "totalUSDT": 664.62,
-        "time": "8:54:12 PM",
-        "pnl": -1.8,
-        "pnlPercent": -0.27,
-        "reason": "Trend Reversal (Turned Green)"
-      },
-      {
-        "id": 1798232052061,
-        "symbol": "AVAXUSDT",
-        "type": "CLOSE SHORT",
-        "action": "CLOSE SHORT",
-        "price": 5.898,
-        "amount": 164.798,
-        "totalUSDT": 971.98,
-        "time": "8:54:12 PM",
-        "pnl": 0.66,
-        "pnlPercent": 0.07,
-        "reason": "Trend Reversal (Turned Green)"
-      },
-      {
-        "id": 1798232051930,
-        "symbol": "XRPUSDT",
-        "type": "CLOSE SHORT",
-        "action": "CLOSE SHORT",
-        "price": 0.8137,
-        "amount": 1365.0369,
-        "totalUSDT": 1110.73,
-        "time": "8:54:11 PM",
-        "pnl": -5.46,
-        "pnlPercent": -0.49,
-        "reason": "Trend Reversal (Turned Green)"
-      },
-      {
-        "id": 1798213188531,
-        "symbol": "SUIUSDT",
-        "type": "SHORT",
-        "action": "SHORT",
-        "price": 0.5813,
-        "amount": 1003.4172,
-        "totalUSDT": 583.29,
-        "time": "3:39:48 PM",
-        "pnl": 0,
-        "pnlPercent": 0,
-        "reason": "Red Trend [Wickless SuperTrend]"
-      },
-      {
-        "id": 1798213188427,
-        "symbol": "NEARUSDT",
-        "type": "SHORT",
-        "action": "SHORT",
-        "price": 2.214,
-        "amount": 299.3792,
-        "totalUSDT": 662.83,
-        "time": "3:39:48 PM",
-        "pnl": 0,
-        "pnlPercent": 0,
-        "reason": "Red Trend [Wickless SuperTrend]"
-      },
-      {
-        "id": 1798213188324,
-        "symbol": "SHIBUSDT",
-        "type": "SHORT",
-        "action": "SHORT",
-        "price": 0.0000032,
-        "amount": 235378376.117,
-        "totalUSDT": 753.21,
-        "time": "3:39:48 PM",
-        "pnl": 0,
-        "pnlPercent": 0,
-        "reason": "Red Trend [Wickless SuperTrend]"
-      },
-      {
-        "id": 1798213188221,
-        "symbol": "PEPEUSDT",
-        "type": "SHORT",
-        "action": "SHORT",
-        "price": 0.0000039,
-        "amount": 219467017.3585,
-        "totalUSDT": 855.92,
-        "time": "3:39:48 PM",
-        "pnl": 0,
-        "pnlPercent": 0,
-        "reason": "Red Trend [Wickless SuperTrend]"
       }
     ],
-    "totalTrades": 968,
+    "totalTrades": 976,
     "winningTrades": 196,
     "autoTradingEnabled": true,
     "riskPerTradePercent": 12,
@@ -843,6 +843,42 @@
     "enableShorting": true
   },
   "recentSignals": [
+    {
+      "symbol": "AVAXUSDT",
+      "signal": "LONG",
+      "action": "LONG",
+      "price": 5.745,
+      "time": "1:59:10 AM",
+      "mode": "3m · Wickless SuperTrend",
+      "reason": "Bullish Trend Entry"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "signal": "LONG",
+      "action": "LONG",
+      "price": 0.8028,
+      "time": "1:59:10 AM",
+      "mode": "3m · Wickless SuperTrend",
+      "reason": "Bullish Trend Entry"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "signal": "LONG",
+      "action": "LONG",
+      "price": 0.04864,
+      "time": "1:59:09 AM",
+      "mode": "3m · Wickless SuperTrend",
+      "reason": "Bullish Trend Entry"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "action": "LONG",
+      "price": 1580.55,
+      "time": "1:59:09 AM",
+      "mode": "3m · Wickless SuperTrend",
+      "reason": "Bullish Trend Entry"
+    },
     {
       "symbol": "PEPEUSDT",
       "signal": "SHORT",
@@ -1076,131 +1112,95 @@
       "time": "8:54:25 PM",
       "mode": "3m · Wickless SuperTrend",
       "reason": "Bearish Trend Entry (Short)"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "signal": "SHORT",
-      "action": "SHORT",
-      "price": 1574.18,
-      "time": "8:54:25 PM",
-      "mode": "3m · Wickless SuperTrend",
-      "reason": "Bearish Trend Entry (Short)"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "signal": "LONG",
-      "action": "LONG",
-      "price": 49400,
-      "time": "8:54:25 PM",
-      "mode": "3m · Wickless SuperTrend",
-      "reason": "Bullish Trend Entry"
-    },
-    {
-      "symbol": "SUIUSDT",
-      "signal": "SHORT",
-      "action": "SHORT",
-      "price": 0.5813,
-      "time": "3:39:48 PM",
-      "mode": "3m · Wickless SuperTrend",
-      "reason": "Bearish Trend Entry (Short)"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "signal": "SHORT",
-      "action": "SHORT",
-      "price": 2.214,
-      "time": "3:39:48 PM",
-      "mode": "3m · Wickless SuperTrend",
-      "reason": "Bearish Trend Entry (Short)"
     }
   ],
   "marketScan": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "price": 49179.33,
-      "candleColor": "red",
-      "brickSize": "145.20421342",
-      "stopLevel": 49236.23476464,
-      "atr": "72.60210671",
+      "price": 49282.26,
+      "candleColor": "green",
+      "brickSize": "98.57368386",
+      "stopLevel": 49204.6765014,
+      "atr": "49.28684193",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
-      "price": 1573.07,
-      "candleColor": "red",
-      "brickSize": "4.51609372",
-      "stopLevel": 1574.58962787,
-      "atr": "2.25804686",
+      "price": 1580.56,
+      "candleColor": "green",
+      "brickSize": "2.80818487",
+      "stopLevel": 1578.22106806,
+      "atr": "1.40409244",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
-      "price": 59.88,
-      "candleColor": "red",
-      "brickSize": "0.18062933",
-      "stopLevel": 59.9317412,
-      "atr": "0.09031467",
+      "price": 59.83,
+      "candleColor": "green",
+      "brickSize": "0.13401413",
+      "stopLevel": 59.72522946,
+      "atr": "0.06700707",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "BNBUSDT": {
       "symbol": "BNBUSDT",
-      "price": 465.2,
-      "candleColor": "red",
-      "brickSize": "1.07572159",
-      "stopLevel": 465.61052344,
-      "atr": "0.53786079",
+      "price": 466.8,
+      "candleColor": "green",
+      "brickSize": "0.86758629",
+      "stopLevel": 466.55853545,
+      "atr": "0.43379314",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "DOGEUSDT": {
       "symbol": "DOGEUSDT",
-      "price": 0.04869,
-      "candleColor": "red",
-      "brickSize": "0.0001858",
-      "stopLevel": 0.04886162,
-      "atr": "0.0000929",
+      "price": 0.04861,
+      "candleColor": "green",
+      "brickSize": "0.00011535",
+      "stopLevel": 0.04855112,
+      "atr": "0.00005767",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "ADAUSDT": {
       "symbol": "ADAUSDT",
       "price": 0.1266,
-      "candleColor": "red",
-      "brickSize": "0.00049777",
-      "stopLevel": 0.12706156,
-      "atr": "0.00024889",
+      "candleColor": "green",
+      "brickSize": "0.00035635",
+      "stopLevel": 0.12633167,
+      "atr": "0.00017817",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "XRPUSDT": {
       "symbol": "XRPUSDT",
-      "price": 0.8027,
-      "candleColor": "red",
-      "brickSize": "0.00236209",
-      "stopLevel": 0.80355822,
-      "atr": "0.00118105",
+      "price": 0.8028,
+      "candleColor": "green",
+      "brickSize": "0.00148712",
+      "stopLevel": 0.80142887,
+      "atr": "0.00074356",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "AVAXUSDT": {
       "symbol": "AVAXUSDT",
-      "price": 5.741,
+      "price": 5.743,
       "candleColor": "green",
-      "brickSize": "0.0173355",
-      "stopLevel": 5.7216645,
-      "atr": "0.00866775",
-      "signal": "BUY",
+      "brickSize": "0.0123847",
+      "stopLevel": 5.73425346,
+      "atr": "0.00619235",
+      "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "PEPEUSDT": {
       "symbol": "PEPEUSDT",
-      "price": 0.00000384,
+      "price": 0.00000383,
       "candleColor": "red",
-      "brickSize": "3e-8",
-      "stopLevel": 0.00000386,
+      "brickSize": "2e-8",
+      "stopLevel": 0.00000385,
       "atr": "1e-8",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
@@ -1217,24 +1217,24 @@
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
-      "price": 2.233,
-      "candleColor": "red",
-      "brickSize": "0.00970465",
-      "stopLevel": 2.23843917,
-      "atr": "0.00485233",
+      "price": 2.242,
+      "candleColor": "green",
+      "brickSize": "0.00700331",
+      "stopLevel": 2.2365453,
+      "atr": "0.00350165",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     },
     "SUIUSDT": {
       "symbol": "SUIUSDT",
-      "price": 0.5685,
-      "candleColor": "red",
-      "brickSize": "0.00182929",
-      "stopLevel": 0.56939923,
-      "atr": "0.00091465",
+      "price": 0.5651,
+      "candleColor": "green",
+      "brickSize": "0.00156093",
+      "stopLevel": 0.56460626,
+      "atr": "0.00078047",
       "signal": "HOLD",
       "mode": "Wickless SuperTrend"
     }
   },
-  "lastUpdated": "2026-12-26T22:43:49.488Z"
+  "lastUpdated": "2026-12-27T01:59:54.137Z"
 }
